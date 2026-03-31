@@ -1,0 +1,13 @@
+.env
+.idea/
+.claude/
+
+# Build output
+bin/
+dist/
+*.exe
+*.test
+
+# OS
+.DS_Store
+Thumbs.db
